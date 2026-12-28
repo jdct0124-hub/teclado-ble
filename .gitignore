@@ -1,0 +1,18 @@
+# Compilaciones de Arduino / PlatformIO
+build/
+.pio/
+*.elf
+*.map
+*.bin.bak
+
+# Credenciales: nunca subir
+secrets.h
+arduino_secrets.h
+
+# Editor / sistema
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+.pytest_cache/
